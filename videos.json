@@ -157,19 +157,6 @@
       "date": "2026-12-12"
     },
     {
-      "id": "2026-12-18-water-bucket-centripetal-force",
-      "file": "videos/2026-12-18-water-bucket-centripetal-force.mp4",
-      "cover": "covers/2026-12-18-water-bucket-centripetal-force.jpg",
-      "title": "水桶倒扣过来，水为什么不洒？3分钟看懂向心力",
-      "caption": "杂技“水流星”转到最高点，桶口朝下水却一滴不洒！剪断绳子小球沿切线飞走，月亮绕地球、汽车转弯、旋转飞椅背后都是同一个“向心力”。F=mv²/r一步步推出最高点的生死线v=√(gr)，再看拱桥上的汽车为什么会“飞”、洗衣机怎么甩干，高一物理一次讲透。评论区：汽车开过拱桥顶，你会感觉变轻还是变重？",
-      "tags": [
-        "向心力",
-        "高中物理",
-        "3D科普"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "id": "2026-12-18-series-parallel-circuits",
       "file": "videos/2026-12-18-series-parallel-circuits.mp4",
       "cover": "covers/2026-12-18-series-parallel-circuits.jpg",
@@ -178,6 +165,19 @@
       "tags": [
         "串联和并联",
         "初中物理",
+        "3D科普"
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-water-bucket-centripetal-force",
+      "file": "videos/2026-12-18-water-bucket-centripetal-force.mp4",
+      "cover": "covers/2026-12-18-water-bucket-centripetal-force.jpg",
+      "title": "水桶倒扣过来，水为什么不洒？3分钟看懂向心力",
+      "caption": "杂技“水流星”转到最高点，桶口朝下水却一滴不洒！剪断绳子小球沿切线飞走，月亮绕地球、汽车转弯、旋转飞椅背后都是同一个“向心力”。F=mv²/r一步步推出最高点的生死线v=√(gr)，再看拱桥上的汽车为什么会“飞”、洗衣机怎么甩干，高一物理一次讲透。评论区：汽车开过拱桥顶，你会感觉变轻还是变重？",
+      "tags": [
+        "向心力",
+        "高中物理",
         "3D科普"
       ],
       "date": "2026-12-18"

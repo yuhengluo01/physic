@@ -272,6 +272,19 @@
         "科学实验"
       ],
       "date": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-lightning-cage-electrostatic-shielding",
+      "file": "videos/2026-12-25-lightning-cage-electrostatic-shielding.mp4",
+      "cover": "covers/2026-12-25-lightning-cage-electrostatic-shielding.jpg",
+      "title": "闪电劈中铁笼，里面的人为什么没事？",
+      "caption": "救命的不是绝缘，恰恰是金属会导电：外电场一来，自由电子立刻搬家，产生的电场和外电场刚好抵消，导体内部场强处处为零，这就是静电屏蔽。打雷时躲在车里更安全，靠的也是金属车壳，不是橡胶轮胎。电工的屏蔽服里织着金属丝，同一个道理。高中物理静电屏蔽，两分钟看懂。高压致命，请勿模仿。你还见过哪些“看不见的笼子”？",
+      "tags": [
+        "静电屏蔽",
+        "高中物理",
+        "闪电"
+      ],
+      "date": "2026-12-25"
     }
   ]
 }

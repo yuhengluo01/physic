@@ -350,6 +350,19 @@
         "万有引力"
       ],
       "date": "2026-12-27"
+    },
+    {
+      "id": "2026-12-27-soap-bubble-turns-black-before-popping",
+      "file": "videos/2026-12-27-soap-bubble-turns-black-before-popping.mp4",
+      "cover": "covers/2026-12-27-soap-bubble-turns-black-before-popping.jpg",
+      "title": "肥皂泡快要破的时候，为什么会先变黑？",
+      "caption": "肥皂水没有颜色，泡泡却五颜六色，快破时头顶还会先变黑！答案是薄膜干涉：膜的前后两个表面各反射一列光，叠在一起，有的颜色变亮，有的被抵消。你看见的不是颜料，是厚度。薄到极点，全部抵消，就黑了。高中物理光的干涉，两分钟看懂。你吹泡泡时，见过那块黑斑吗？",
+      "tags": [
+        "薄膜干涉",
+        "高中物理",
+        "肥皂泡"
+      ],
+      "date": "2026-12-27"
     }
   ]
 }
